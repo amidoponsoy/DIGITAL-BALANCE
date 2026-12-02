@@ -57,11 +57,14 @@ a.button {
     text-decoration: none;
     border-radius: 30px;
     border: 2px solid #ffffff;
+
+    transition: all 0.4s ease;
 }
 
 a.button:hover {
-    background-color: transparent;
+    background-color: #1a56a8;
     color: #ffffff;
+    transform: translateY(-4px);
 }
 
 a.button.alt {
