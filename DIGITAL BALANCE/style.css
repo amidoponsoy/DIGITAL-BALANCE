@@ -314,9 +314,22 @@ footer p {
         grid-template-columns: 1fr;
     }
 
+    .ojectss,
+    .warning-content {
+        flex-direction: column;
+    }
+
+    .ojectss img,
+    .warning-content img {
+        width: 100%;
+        height: auto;
+        max-width: 300px;
+    }
+
     header {
-    padding: 35px 15px;
-}
+        padding: 35px 15px;
+    }
+
 
 header.hero {
     min-height: 75vh;
