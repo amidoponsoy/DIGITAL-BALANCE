@@ -16,28 +16,34 @@ body {
 /* ---------- Header / hero ---------- */
 
 header {
-    padding: 50px 20px;
     text-align: center;
     color: #ffffff;
     background-color: #0f3a75;
-    background-image: linear-gradient(rgba(8, 38, 88, 0.72), rgba(8, 38, 88, 0.72)), url("images/section-a.jpg");
+    background-image:
+        linear-gradient(rgba(8, 38, 88, 0.55), rgba(8, 38, 88, 0.55)),
+        url("images/section-a.jpg");
     background-size: cover;
     background-position: center;
 }
 
 header.hero {
-    padding: 90px 20px;
+    min-height: 85vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 header h1 {
-    margin: 0 0 10px 0;
-    font-size: 36px;
+    margin: 0 0 15px 0;
+    font-size: 55px;
 }
 
 header p {
     margin: 0 auto;
-    max-width: 650px;
-    font-size: 18px;
+    max-width: 700px;
+    font-size: 20px;
     color: #dbe9fb;
 }
 
