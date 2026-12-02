@@ -96,12 +96,15 @@ nav a {
     color: #1a56a8;
     font-weight: bold;
     text-decoration: none;
-    border-radius: 30px ;
+    border-radius: 30px;
+
+    transition: all 0.3s ease;
 }
 
 nav a:hover {
-    background-color: #e3eefb;
-    border: 3px solid #1a56a8;
+    background-color: #1a56a8;
+    color: #ffffff;
+    transform: translateY(-3px);
 }
 
 /* ---------- Main layout ---------- */
