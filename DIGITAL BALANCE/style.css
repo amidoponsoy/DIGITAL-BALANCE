@@ -217,19 +217,47 @@ main > section:nth-of-type(even) {
 
 /* ---------- Site map list (home) ---------- */
 
-.overview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 32px; }
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+    margin-top: 32px;
+}
+
 .overview-card {
     display: block;
-    padding-top: 18px;
+    padding: 24px;
     color: var(--text);
     text-decoration: none;
-    border-top: 3px solid var(--blue);
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--blue);
+    border-radius: 12px;
+    transition: 0.3s ease;
 }
-.overview-card:hover { border-top-color: var(--accent); }
-.overview-card:hover h3 { text-decoration: underline; }
-.overview-card span { display: block; margin-bottom: 4px; font-size: 14px; font-weight: 700; color: var(--muted); }
-.overview-card p { margin: 0; color: var(--muted); }
 
+.overview-card:hover {
+    border-top-color: var(--accent);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.overview-card:hover h3 {
+    text-decoration: underline;
+}
+
+.overview-card span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.overview-card p {
+    margin: 0;
+    color: var(--muted);
+}
 /* ---------- Tables ---------- */
 
 table { width: 100%; margin-top: 16px; border-collapse: collapse; background: #fff; }
